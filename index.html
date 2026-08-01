@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sog'lom Keksalik</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-top">
+        <h1>🌿 Sog'lom Keksalik</h1>
+      </div>
+      <p>Sog'lom hayot — baxtli keksalik</p>
+    </header>
+
+    <main>
+      <div class="button-container">
+        <a href="soglik.html" class="btn">🩺 Sog'liq maslahatlari</a>
+        <a href="ovqatlanish.html" class="btn">🌿 Sog'lom ovqatlanish</a>
+        <a href="sport.html" class="btn">🏃‍♂️ Sport va mashqlar</a>
+        <a href="duolar.html" class="btn">🕌 Shifobaxsh duolar</a>
+        <a href="aloqa.html" class="btn">🚨 Tezkor yordam va aloqa</a>
+      </div>
+
+      <div id="dashboardSection" class="dashboard">
+        <h2>📊 Sizning Sog'liq Kundaligingiz</h2>
+
+        <div class="dashboard-grid">
+          <div class="dash-card">
+            <h3>🩺 Qon bosimi (Davleniya)</h3>
+            <div class="input-group">
+              <input type="number" id="bpInput" placeholder="Masalan: 120" />
+              <button id="saveBpBtn" type="button">Saqlash</button>
+            </div>
+            <p id="bpResult" class="result-text">
+              Oxirgi ko'rsatkich: Kiritilmagan
+            </p>
+          </div>
+
+          <div class="dash-card">
+            <h3>💊 Kunlik Dorilar Ro'yxati va Eslatma</h3>
+            <div class="input-group">
+              <input
+                type="text"
+                id="pillInput"
+                placeholder="Dori nomini yozing"
+              />
+              <input
+                type="time"
+                id="pillTimeInput"
+                style="width: 120px; font-size: 16px; padding: 5px"
+              />
+              <button id="addPillBtn" type="button">Qo'shish</button>
+            </div>
+            <ul id="pillList" class="pill-list"></ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script defer src="script.js"></script>
+  </body>
+</html>

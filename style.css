@@ -1,0 +1,451 @@
+/* Google Fonts'dan silliq va o'qishga oson shrift */
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", Arial, sans-serif;
+  background: #f4fff8; /* Och shifobaxsh yashil fon */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  color: #1e293b; /* Matnlar quyuq va aniq o'qiladigan rangda */
+  padding: 40px 20px;
+}
+
+/* Yuqori qism (Header) yangilandi */
+header {
+  width: 100%;
+  max-width: 1000px;
+  margin-bottom: 40px;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #155e75; /* Chiroyli to'q firuza rang */
+}
+
+header p {
+  font-size: 1.25rem;
+  color: #047857; /* To'q yashil */
+  font-weight: 500;
+}
+
+/* Maxsus Tizimga kirish tugmasi */
+.auth-btn {
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(4, 120, 87, 0.2);
+  transition: all 0.3s ease;
+}
+
+.auth-btn:hover {
+  background: #047857;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(4, 120, 87, 0.3);
+}
+
+/* Asosiy konteyner */
+main {
+  width: 100%;
+  max-width: 1000px;
+}
+
+/* Premium Bento Grid */
+.button-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+/* Tugmalarning asosiy stillari */
+.btn {
+  grid-column: span 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 35px 24px;
+  background: #ffffff; /* Tugmalar oq rangda yaqqol ajralib turadi */
+  border: 2px solid rgba(0, 0, 0, 0.03);
+  border-radius: 24px;
+  color: #1e293b; /* To'q o'qiladigan matn */
+  text-decoration: none;
+  font-size: 1.2rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 60, 30, 0.06);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Oddiy tugmalar ustiga sichqoncha kelganda */
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(4, 120, 87, 0.12);
+  border-color: #059669;
+  color: #059669;
+}
+
+/* === MAXSUS RANG-BARANG TUGMALAR === */
+
+/* 3-tugma: "Sport va mashqlar" */
+.btn:nth-child(3) {
+  grid-column: span 6;
+  background: linear-gradient(135deg, #e6fdf0 0%, #bbf7d0 100%);
+  border: 2px solid #4ade80;
+  color: #065f46;
+}
+.btn:nth-child(3):hover {
+  background: linear-gradient(135deg, #bbf7d0 0%, #86efac 100%);
+  box-shadow: 0 15px 30px rgba(22, 163, 74, 0.2);
+  transform: translateY(-5px);
+}
+
+/* 5-tugma: "Tezkor yordam va aloqa" */
+.btn:nth-child(5) {
+  grid-column: span 6;
+  background: linear-gradient(135deg, #fef2f2 0%, #fee2e2 100%);
+  border: 2px solid #fca5a5;
+  color: #991b1b;
+}
+.btn:nth-child(5):hover {
+  background: linear-gradient(135deg, #fee2e2 0%, #fecaca 100%);
+  box-shadow: 0 15px 30px rgba(220, 38, 38, 0.2);
+  border-color: #ef4444;
+  transform: translateY(-5px);
+}
+
+/* === RO'YXATDAN O'TISH MODAL OYNASI === */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 2000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(15, 23, 42, 0.6); /* To'q shaffof fon */
+  backdrop-filter: blur(4px); /* Orqa fonni silliq xira qilish */
+}
+
+.modal-content {
+  background-color: #ffffff;
+  margin: 8% auto;
+  padding: 35px;
+  border-radius: 28px;
+  width: 90%;
+  max-width: 420px;
+  position: relative;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  animation: zoomIn 0.3s ease-out;
+}
+
+.close-btn {
+  position: absolute;
+  right: 24px;
+  top: 20px;
+  font-size: 30px;
+  cursor: pointer;
+  color: #64748b;
+  transition: color 0.2s;
+}
+
+.close-btn:hover {
+  color: #1e293b;
+}
+
+/* Tab tugmalari (Kirish / Ro'yxatdan o'tish) */
+.tab-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 25px;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.tab-btn {
+  background: none;
+  border: none;
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  border-bottom: 3px solid #059669;
+  color: #059669;
+}
+
+/* Forma elementlari */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-form h3 {
+  font-size: 1.4rem;
+  color: #155e75;
+  margin-bottom: 5px;
+}
+
+.auth-form input {
+  padding: 14px 18px;
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.auth-form input:focus {
+  border-color: #059669;
+}
+
+.submit-btn {
+  background-color: #059669;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 16px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  margin-top: 10px;
+}
+
+.submit-btn:hover {
+  background-color: #047857;
+}
+
+/* --- JIDDIY QO'SHIMCHA: Google tugmasi stili --- */
+.google-btn {
+  background-color: #f8fafc;
+  color: #334155;
+  border: 2px solid #e2e8f0;
+  padding: 14px;
+  border-radius: 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.2s;
+}
+
+.google-btn:hover {
+  background-color: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+/* --- JIDDIY QO'SHIMCHA: Sog'liq Kundaligi (Dashboard) stillari --- */
+.dashboard {
+  background: #ffffff;
+  padding: 35px;
+  border-radius: 28px;
+  margin-top: 40px;
+  box-shadow: 0 15px 35px rgba(0, 60, 30, 0.05);
+  border: 2px solid rgba(5, 150, 105, 0.08);
+  width: 100%;
+  animation: zoomIn 0.5s ease-out;
+}
+
+.dashboard h2 {
+  color: #155e75;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.dash-card {
+  background: #f8fafc;
+  border: 2px solid #f1f5f9;
+  padding: 24px;
+  border-radius: 20px;
+  transition: transform 0.3s ease;
+}
+
+.dash-card:hover {
+  transform: translateY(-2px);
+  border-color: #bbf7d0;
+}
+
+.dash-card h3 {
+  font-size: 1.2rem;
+  color: #1e293b;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.input-group {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.input-group input {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 1rem;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.input-group input:focus {
+  border-color: #059669;
+}
+
+.input-group button {
+  background: #059669;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.2s;
+}
+
+.input-group button:hover {
+  background: #047857;
+}
+
+.result-text {
+  font-weight: 600;
+  color: #047857;
+  background: #e6fdf0;
+  padding: 10px 14px;
+  border-radius: 10px;
+  display: inline-block;
+  font-size: 0.95rem;
+}
+
+.pill-list {
+  list-style: none;
+  padding: 0;
+}
+
+.pill-list li {
+  background: white;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #f1f5f9;
+  font-weight: 500;
+  font-size: 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1.1rem;
+  transition: transform 0.2s;
+}
+
+.delete-btn:hover {
+  transform: scale(1.2);
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Animatsiyalar */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Mobil qurilmalar uchun moslashuvchanlik */
+@media (max-width: 768px) {
+  header {
+    text-align: center;
+  }
+  .header-top {
+    flex-direction: column;
+    gap: 15px;
+  }
+  header h1 {
+    font-size: 2.2rem;
+  }
+  .button-container {
+    grid-template-columns: 1fr;
+  }
+  .btn {
+    grid-column: span 1 !important;
+    padding: 25px 20px;
+  }
+  .modal-content {
+    margin: 20% auto;
+    padding: 25px;
+  }
+  .dashboard {
+    padding: 20px;
+  }
+  .input-group {
+    flex-direction: column;
+  }
+}

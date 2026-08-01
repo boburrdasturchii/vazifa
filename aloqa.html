@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tezkor Yordam va Aloqa</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f4fff4; /* Och yashil fon */
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 10px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            color: #d9534f; /* Favqulodda vaziyatlar uchun qizg'ish rang */
+            font-size: 2.2rem;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            color: #666;
+            margin-top: 0;
+        }
+
+        /* Siz rasmda ko'rsatgan aynan o'sha akkurat karta dizayni */
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 16px; /* Burchaklarni mukammal yumaloqlash */
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05); /* Yumshoq akkurat soya */
+            border-left: 6px solid #d9534f; /* Tez yordam uchun chap qizil chiziq */
+        }
+
+        .card-family {
+            border-left: 6px solid #278556; /* Yaqinlar uchun chap yashil chiziq */
+        }
+
+        .card h2 {
+            margin-top: 0;
+            font-size: 1.45rem;
+            color: #333;
+        }
+
+        /* Katta va qulay qo'ng'iroq qilish tugmalari */
+        .call-btn {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: #d9534f;
+            color: white;
+            text-decoration: none;
+            padding: 18px 25px;
+            border-radius: 12px;
+            font-size: 1.35rem;
+            font-weight: bold;
+            margin-top: 15px;
+            box-shadow: 0 5px 15px rgba(217, 83, 79, 0.15);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .call-btn-green {
+            background: #278556;
+            box-shadow: 0 5px 15px rgba(39, 133, 86, 0.15);
+        }
+
+        .call-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .phone-icon {
+            font-size: 1.5rem;
+        }
+
+        /* Orqaga qaytish tugmasi */
+        .btn-back {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 14px 25px;
+            background: #278556;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 10px rgba(39, 133, 86, 0.2);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🚨 Tezkor Yordam va Yaqinlar bilan Aloqa</h1>
+        <p>Zarur vaziyatda tugmani bosing — telefoningiz avtomatik qo'ng'iroq qiladi</p>
+    </header>
+
+    <!-- 1. Davlat tezkor xizmatlari -->
+    <div class="card">
+        <h2>Emergency xizmatlari (Shoshilinch raqamlar)</h2>
+        <p>Shoshilinch tibbiy yordam va yong'in xavfsizligi xizmatiga qo'ng'iroq qilish:</p>
+        
+        <a href="tel:103" class="call-btn">
+            <span>🚑 103 — Tez Tibbiy Yordam</span>
+            <span class="phone-icon">📞</span>
+        </a>
+
+        <a href="tel:101" class="call-btn" style="background: #f0ad4e; box-shadow: 0 5px 15px rgba(240, 173, 78, 0.15);">
+            <span>👨‍🚒 101 — Yong'in xavfsizligi (FVV)</span>
+            <span class="phone-icon">📞</span>
+        </a>
+    </div>
+
+    <!-- 2. Yaqinlar va Shifokor -->
+    <div class="card card-family">
+        <h2>👨‍👩‍👧‍👦 Mening yaqinlarim</h2>
+        <p>O'g'lingiz, qizingiz yoki shaxsiy shifokoringiz raqamini shu erga bog'lab qo'yishingiz mumkin:</p>
+
+        <!-- Bu yerga `tel:` qismidan keyin xohlagan telefon raqamingizni yozib qo'ying -->
+        <a href="tel:+998994022606" class="call-btn call-btn-green">
+            <span>🏠 nodir oglim (Yaqinlarim)</span>
+            <span class="phone-icon">📞</span>
+        </a>
+
+        <a href="+998999882606" class="call-btn call-btn-green" style="background: #4b86b4; box-shadow: 0 5px 15px rgba(75, 134, 180, 0.15);">
+            <span>🩺 Yulduz kelin</span>
+            <span class="phone-icon">📞</span>
+        </a>
+    </div>
+
+    <!-- Orqaga qaytish -->
+    <a href="index.html" class="btn-back">⬅ Bosh sahifaga qaytish</a>
+
+</div>
+
+</body>
+</html>
